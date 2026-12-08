@@ -1,1 +1,3 @@
 brew install git
+git init
+git config
